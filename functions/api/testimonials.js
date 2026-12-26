@@ -9,8 +9,10 @@ const json = (data, status = 200) =>
     headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" },
   });
 
-const isAdmin = (request, env) =>
-  Boolean(env.ADMIN_KEY) && request.headers.get("x-admin-key") === env.ADMIN_KEY;
+const isAdmin = (request, env) => {
+  const k = String(env.ADMIN_KEY || "").trim();
+  return Boolean(k) && (request.headers.get("x-admin-key") || "").trim() === k;
+};
 
 export async function onRequestGet({ request, env }) {
   if (!env.DB) return json({ ok: false, error: "storage_unavailable", items: [] }, 503);
