@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solidarity &amp; Testimonials — Toroborn</title>
+<meta name="description" content="Moderated accounts from people with relevant experience: unnamed payors, unproduced contracts, unconsented data use. Submit securely — nothing publishes without review.">
+<link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Archivo:wght@400;500;600;700&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/main.css">
+<meta property="og:title" content="Solidarity &amp; Testimonials — Toroborn">
+<meta property="og:description" content="Your account belongs on the record. Every submission is reviewed before publication.">
+<meta property="og:type" content="website">
+</head>
+<body data-page="testimonials">
+
+<header class="nav"><div class="nav-inner">
+  <a class="brand" href="/"><img class="brand-seal" src="/assets/img/favicon.svg" alt="">
+    <span><span class="brand-name">TORO<span>BORN</span></span><span class="brand-sub">Public record</span></span></a>
+  <ul class="nav-links">
+    <li><a href="/declaration">Declaration</a></li>
+    <li><a href="/legal">Legal Framework</a></li>
+    <li><a href="/action-plans">Action Plans</a></li>
+    <li><a href="/journal">Journal</a></li>
+    <li><a href="/testimonials" aria-current="page">Solidarity</a></li>
+  </ul>
+  <a class="btn btn-sm nav-cta" href="/rights-check">Know Your Rights</a>
+  <button class="nav-burger" aria-expanded="false" aria-label="Menu"><span></span><span></span><span></span></button>
+</div></header>
+<div class="mobile-menu">
+  <a href="/declaration">Declaration <small>01</small></a>
+  <a href="/legal">Legal Framework <small>02</small></a>
+  <a href="/action-plans">Action Plans <small>03</small></a>
+  <a href="/journal">Journal <small>04</small></a>
+  <a href="/testimonials">Solidarity <small>05</small></a>
+  <a href="/rights-check">Know Your Rights <small>06</small></a>
+  <a href="/disclaimer">Disclaimer <small>07</small></a>
+</div>
+
+<main>
+<section class="page-hero">
+  <div class="wrap">
+    <nav class="crumbs"><a href="/">Record</a> / <b>Exhibit D · Solidarity</b></nav>
+    <h1>Your account belongs <em>on the record.</em></h1>
+    <p class="lede">If you have experienced unnamed payors, unproduced contracts, or unconsented use of your data, share what you personally know. Accounts are moderated before publication — and private contact details never appear.</p>
+    <div class="hero-meta">
+      <span class="chip"><b id="tCount">1</b> published account(s)</span>
+      <span class="chip"><span class="status-dot status-pending"></span> Submissions start as <b>pending</b></span>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:10px">
+  <div class="wrap">
+    <div class="moderation-strip rv">
+      <div class="mod-step"><b>1</b><span><strong>Submit</strong> — your account enters the queue as <em>pending</em>. Only the record keeper can see it.</span></div>
+      <div class="mod-step"><b>2</b><span><strong>Review</strong> — checked for firsthand relevance, privacy of others, and safety. You may be contacted privately if you left contact details.</span></div>
+      <div class="mod-step"><b>3</b><span><strong>Publish</strong> — approved accounts appear below with a reviewed stamp. Rejected accounts never appear.</span></div>
+    </div>
+
+    <div class="t-grid" id="tGrid">
+      <noscript>
+        <article class="tcard"><span class="stamp stamp-brass">Record keeper</span>
+          <blockquote>I keep this record so that anyone facing the same silence — unnamed payors, unproduced contracts, unconsented data use — can find the statutes, the steps, and the standing to ask for verification.</blockquote>
+          <div class="tcard-who"><div class="tcard-avatar">GC</div><div><b>Gio Celeste</b><small>Record keeper · Data subject</small></div></div>
+        </article>
+      </noscript>
+    </div>
+
+    <div class="grid-2" style="align-items:start" id="share">
+      <div class="form-card rv">
+        <span class="eyebrow">Secure submission</span>
+        <h2 style="font-family:var(--font-display);font-size:1.7rem;font-weight:600;margin:.5em 0 .8em">Share your experience</h2>
+        <form id="tForm" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="tName">Name <small>— optional; blank publishes as Anonymous</small></label>
+              <input id="tName" name="name" type="text" maxlength="80" autocomplete="name" placeholder="Your name, or leave blank">
+            </div>
+            <div class="field">
+              <label for="tRole">Role / context <small>— optional</small></label>
+              <input id="tRole" name="role" type="text" maxlength="80" placeholder="e.g. Former contractor · Consumer">
+            </div>
+            <div class="field full">
+              <label for="tMessage">Your account <small>— required, 20–2000 characters; firsthand experience only</small></label>
+              <textarea id="tMessage" name="message" maxlength="2100" required placeholder="What happened, when, and what you were able to document. Do not include other people's private information."></textarea>
+              <span class="count" id="tCountChars">0 / 2000</span>
+            </div>
+            <div class="field full">
+              <label for="tContact">Private contact <small>— optional; never published, used only for verification</small></label>
+              <input id="tContact" name="contact" type="text" maxlength="120" placeholder="Email or handle the record keeper can reach you at">
+            </div>
+            <div class="hp-field" aria-hidden="true">
+              <label for="tWebsite">Website</label>
+              <input id="tWebsite" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+            <div class="field full">
+              <label class="consent-row" for="tConsent">
+                <input id="tConsent" type="checkbox" required>
+                <span>I confirm this is my own firsthand account, I have not included other people's private data, and I understand it will be reviewed before publication. Nothing here grants consent to any processing of my data beyond storing this submission for moderation.</span>
+              </label>
+            </div>
+          </div>
+          <div style="margin-top:22px;display:flex;gap:14px;align-items:center;flex-wrap:wrap">
+            <button class="btn" id="tSubmit" type="submit">Submit for review</button>
+            <span class="chip"><span class="status-dot status-pending"></span> Nothing auto-publishes</span>
+          </div>
+          <div class="form-msg" id="tMsg" role="status"></div>
+        </form>
+      </div>
+
+      <div class="rv" style="--d:.1s">
+        <div class="card" style="margin-bottom:18px">
+          <h3>What makes an account useful</h3>
+          <p>Dates and sequence. What was said, by whom, and in what form. What you asked for — proof of payment, written authority, the contract — and what was produced or refused. Which offices you contacted and any reference numbers. Specifics let reviewers verify; conclusions don't.</p>
+        </div>
+        <div class="card" style="margin-bottom:18px">
+          <h3>What never to include</h3>
+          <p>Other people's addresses, phone numbers, IDs, or intimate material. Speculation presented as fact. Names of persons unconnected to your experience. The record's <a href="/disclaimer">disclaimer</a> applies to every published account: no allegation by association, no final determinations.</p>
+        </div>
+        <div class="card">
+          <h3>Prefer to act instead?</h3>
+          <p>You don't need to publish anything to use this record. The <a href="/action-plans">action plans</a> work anonymously, and the <a href="/rights-check">rights check</a> never leaves your browser. Corrections to this site itself can be sent through the same form — mark them “correction”.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer"><div class="wrap">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="/"><img class="brand-seal" src="/assets/img/favicon.svg" alt=""><span><span class="brand-name">TORO<span>BORN</span></span><span class="brand-sub">Public record</span></span></a>
+      <p>A civilian's public record: documents, statutes, and step-by-step routes for verification — preserved in the open and open to correction.</p>
+      <div class="footer-social">
+        <a href="https://facebook.com/Toroborn" target="_blank" rel="noopener" aria-label="Toroborn on Facebook"><svg viewBox="0 0 24 24"><path d="M13 10h3l-.5 3H13v9h-3v-9H7v-3h3V8a4 4 0 0 1 4-4h3v3h-3a1 1 0 0 0-1 1v2z"/></svg></a>
+        <a href="https://x.com/Toroborn" target="_blank" rel="noopener" aria-label="Toroborn on X"><svg viewBox="0 0 24 24"><path d="M4 4l7.2 9.3L4.4 20h2.5l5.4-5.3L16.8 20H20l-7.5-9.7L18.9 4h-2.5l-4.8 4.7L8 4H4z"/></svg></a>
+        <a href="https://www.linkedin.com/in/gio-celeste-35a682256/" target="_blank" rel="noopener" aria-label="Gio Celeste on LinkedIn"><svg viewBox="0 0 24 24"><path d="M6.5 8.5v12H3v-12h3.5zM4.7 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM21 13.4v7.1h-3.5v-6.6c0-1.6-.6-2.7-2-2.7-1.1 0-1.8.7-2.1 1.4-.1.3-.1.7-.1 1v6.9H9.8s.1-11.2 0-12h3.5v1.7c.5-.7 1.3-1.8 3.2-1.8 2.3 0 4.5 1.5 4.5 5z"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h4>The record</h4>
+      <ul class="footer-links">
+        <li><a href="/declaration">The Declaration</a></li>
+        <li><a href="/legal">Legal Framework</a></li>
+        <li><a href="/action-plans">Plans for Action</a></li>
+        <li><a href="/journal">Journal</a></li>
+        <li><a href="/testimonials">Solidarity &amp; Testimonials</a></li>
+        <li><a href="/rights-check">Know Your Rights</a></li>
+        <li><a href="/disclaimer">Full Disclaimer</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Official channels</h4>
+      <ul class="footer-links">
+        <li><a href="https://privacy.gov.ph" target="_blank" rel="noopener">National Privacy Commission <small>privacy.gov.ph</small></a></li>
+        <li><a href="https://www.dole.gov.ph" target="_blank" rel="noopener">DOLE <small>wages &amp; labor</small></a></li>
+        <li><a href="https://www.dti.gov.ph" target="_blank" rel="noopener">DTI <small>consumer remedies</small></a></li>
+        <li><a href="https://nbi.gov.ph" target="_blank" rel="noopener">NBI Cybercrime <small>nbi.gov.ph</small></a></li>
+        <li><a href="https://acg.pnp.gov.ph" target="_blank" rel="noopener">PNP Anti-Cybercrime <small>acg.pnp.gov.ph</small></a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-legal">
+    <p><strong>Not legal advice.</strong> This site contains statements of position, reported information, and legal arguments published for public awareness and to request independent verification by the competent authorities. It makes no final determination of any person's liability. Read the full <a href="/disclaimer">disclaimer</a>.</p>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Carlos Gio C. Celeste · Toroborn</span>
+      <span>Version-controlled · <a href="https://github.com/Kelestios/toroborn-dot-com" target="_blank" rel="noopener">source on GitHub</a></span>
+    </div>
+  </div>
+</div></footer>
+
+<script src="/assets/js/data.js"></script>
+<script src="/assets/js/main.js"></script>
+</body>
+</html>

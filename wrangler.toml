@@ -1,0 +1,8 @@
+name = "toroborn-dot-com"
+pages_build_output_dir = "public"
+compatibility_date = "2025-09-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "toroborn-db"
+database_id = "211cf633-5281-4b53-a597-623a14267629"

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Toroborn public record seal">
+  <defs>
+    <path id="arc" d="M100,100 m-76,0 a76,76 0 1,1 152,0 a76,76 0 1,1 -152,0"/>
+    <radialGradient id="wax" cx="38%" cy="32%" r="80%">
+      <stop offset="0%" stop-color="#D6402A"/>
+      <stop offset="55%" stop-color="#A32717"/>
+      <stop offset="100%" stop-color="#6E160A"/>
+    </radialGradient>
+  </defs>
+  <circle cx="100" cy="100" r="97" fill="none" stroke="#A32717" stroke-width="5" stroke-dasharray="7 5"/>
+  <circle cx="100" cy="100" r="92" fill="url(#wax)"/>
+  <circle cx="100" cy="100" r="88" fill="none" stroke="#E9C170" stroke-width="1" opacity=".55"/>
+  <circle cx="100" cy="100" r="62" fill="none" stroke="#E9C170" stroke-width="1.4" opacity=".8"/>
+  <text font-family="'Spline Sans Mono',Consolas,monospace" font-size="10.5" letter-spacing="2.6" fill="#E9C170">
+    <textPath href="#arc" startOffset="0">TOROBORN · PUBLIC RECORD · VERIFICATION REQUESTED ·</textPath>
+  </text>
+  <g stroke="#E9C170" stroke-width="3" fill="none" stroke-linecap="round">
+    <line x1="100" y1="62" x2="100" y2="132"/>
+    <line x1="66" y1="74" x2="134" y2="74"/>
+    <path d="M66,74 L56,96 M66,74 L76,96"/>
+    <path d="M52,96 a14,9 0 0 0 28,0"/>
+    <path d="M134,74 L124,96 M134,74 L144,96"/>
+    <path d="M120,96 a14,9 0 0 0 28,0"/>
+    <line x1="84" y1="132" x2="116" y2="132"/>
+    <circle cx="100" cy="62" r="4" fill="#E9C170"/>
+  </g>
+  <text x="100" y="152" text-anchor="middle" font-family="'Spline Sans Mono',Consolas,monospace" font-size="8.5" letter-spacing="3" fill="#E9C170">ON RECORD</text>
+</svg>

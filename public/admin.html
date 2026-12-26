@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Record Keeper Console — Toroborn</title>
+<meta name="description" content="Moderation console for the Toroborn public record. Nothing publishes without review.">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Archivo:wght@400;500;600;700&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/main.css">
+</head>
+<body data-page="admin">
+
+<header class="nav"><div class="nav-inner">
+  <a class="brand" href="/"><img class="brand-seal" src="/assets/img/favicon.svg" alt="">
+    <span><span class="brand-name">TORO<span>BORN</span></span><span class="brand-sub">Public record</span></span></a>
+  <ul class="nav-links">
+    <li><a href="/declaration">Declaration</a></li>
+    <li><a href="/legal">Legal Framework</a></li>
+    <li><a href="/action-plans">Action Plans</a></li>
+    <li><a href="/journal">Journal</a></li>
+    <li><a href="/testimonials">Solidarity</a></li>
+  </ul>
+  <a class="btn btn-sm nav-cta" href="/rights-check">Know Your Rights</a>
+  <button class="nav-burger" aria-expanded="false" aria-label="Menu"><span></span><span></span><span></span></button>
+</div></header>
+<div class="mobile-menu">
+  <a href="/declaration">Declaration <small>01</small></a>
+  <a href="/legal">Legal Framework <small>02</small></a>
+  <a href="/action-plans">Action Plans <small>03</small></a>
+  <a href="/journal">Journal <small>04</small></a>
+  <a href="/testimonials">Solidarity <small>05</small></a>
+  <a href="/rights-check">Know Your Rights <small>06</small></a>
+  <a href="/disclaimer">Disclaimer <small>07</small></a>
+</div>
+
+<main>
+<section class="page-hero" style="padding-bottom:20px">
+  <div class="wrap" style="text-align:center">
+    <nav class="crumbs"><a href="/">Record</a> / <b>Record keeper · Moderation</b></nav>
+    <h1>The moderation <em>console.</em></h1>
+    <p class="lede" style="margin:0 auto">Nothing publishes without review. Approve to make an account public, reject to hide it, delete to remove it permanently.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:14px">
+  <div class="wrap" style="max-width:900px">
+    <div class="admin-gate" id="adminGate">
+      <form class="form-card" id="adminLogin">
+        <span class="eyebrow">Restricted</span>
+        <h2 style="font-family:var(--font-display);font-size:1.5rem;margin:.5em 0 .8em">Record-keeper key</h2>
+        <div class="field">
+          <label for="adminKey">Admin key</label>
+          <input id="adminKey" type="password" autocomplete="off" placeholder="Enter the ADMIN_KEY secret" required>
+        </div>
+        <p style="font-size:.8rem;color:var(--mute);margin:14px 0 20px">The key is the <b>ADMIN_KEY</b> secret configured on the Cloudflare Pages project. It is kept in this browser's session only and never stored on disk.</p>
+        <button class="btn" type="submit">Unlock console</button>
+      </form>
+    </div>
+
+    <div class="admin-panel" id="adminPanel">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px">
+        <div class="admin-tabs">
+          <button class="admin-tab active" data-tab="pending">Pending <span class="n">0</span></button>
+          <button class="admin-tab" data-tab="approved">Approved <span class="n">0</span></button>
+          <button class="admin-tab" data-tab="rejected">Rejected <span class="n">0</span></button>
+          <button class="admin-tab" data-tab="all">All <span class="n">0</span></button>
+        </div>
+        <div style="display:flex;gap:8px">
+          <button class="btn btn-quiet btn-sm" id="adminRefresh">Refresh</button>
+          <button class="btn btn-quiet btn-sm" id="adminLogout">Lock</button>
+        </div>
+      </div>
+      <div id="adminList"></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer"><div class="wrap">
+  <div class="footer-legal">
+    <p><strong>Moderation standard.</strong> Publish firsthand accounts only; strip or reject anything containing other people's private data; keep the disclaimer's posture — no final determinations, no allegation by association.</p>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Carlos Gio C. Celeste · Toroborn</span>
+      <span><a href="/testimonials">Public solidarity page</a> · <a href="/">Record home</a></span>
+    </div>
+  </div>
+</div></footer>
+
+<script src="/assets/js/data.js"></script>
+<script src="/assets/js/main.js"></script>
+</body>
+</html>

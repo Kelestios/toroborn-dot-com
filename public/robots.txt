@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+
+Sitemap: https://toroborn-dot-com.pages.dev/sitemap.xml

@@ -1,0 +1,15 @@
+{
+  "name": "toroborn-dot-com",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Toroborn — a civilian's public record. Static multi-page site + Cloudflare Pages Functions + D1.",
+  "scripts": {
+    "dev": "wrangler pages dev",
+    "deploy": "wrangler pages deploy",
+    "db:init": "wrangler d1 execute toroborn-db --remote --file=schema.sql",
+    "db:init:local": "wrangler d1 execute toroborn-db --local --file=schema.sql"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  }
+}
